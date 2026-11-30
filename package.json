@@ -1,0 +1,1 @@
+{"description":"The Funniest Deadline Excuse — one line, at most 120 characters, written to /output/entry.txt","license":"MIT","main":"main.ts","name":"funniest-deadline-excuse-01","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
